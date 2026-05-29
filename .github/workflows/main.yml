@@ -1,0 +1,7 @@
+name:Akshat Gulabchand jaiswal
+on:[push]
+jobs:
+run-tests:
+run-on :ubuntu latest
+stps:
+-run:echo "i am writing in a notepad because i want to poerform CI/CD workflows management"
